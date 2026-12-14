@@ -1,0 +1,7 @@
+#PLACEMENT.TXT
+2026-12-09 15:32:46 | Rahul (Customer) | DEPOSIT | Deposited 1000.0. Balance: 6000.0
+2026-12-09 15:32:46 | Rahul (Customer) | WITHDRAW | Blocked: Minimum balance rule violated
+2026-12-09 15:32:46 | Rahul (Customer) | VIEW_LOGS | BLOCKED - Restricted action2026-12-09 15:36:54 | Rahul (Customer) | DEPOSIT | Deposited 2000.0. Balance: 7000.0
+2026-12-10 12:39:01 | Rahul (Customer) | DEPOSIT | Deposited 1111.0. Balance: 6111.0
+2026-12-10 12:40:10 | Rahul (Customer) | VIEW_LOGS | BLOCKED - Restricted action
+2026-12-10 12:40:37 | Rahul (Customer) | DEPOSIT | Deposited 88888.0. Balance: 93888.0
